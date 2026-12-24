@@ -1,0 +1,4 @@
+/outputs/reference.weights.h5 filter=lfs diff=lfs merge=lfs -text
+/outputs/tuned.weights.h5 filter=lfs diff=lfs merge=lfs -text
+/outputs/validation_winner.keras filter=lfs diff=lfs merge=lfs -text
+/outputs/warm.weights.h5 filter=lfs diff=lfs merge=lfs -text

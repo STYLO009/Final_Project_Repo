@@ -1,0 +1,19 @@
+{
+  "winner": "alternative",
+  "stage": "tuned",
+  "labels": [
+    "No DR",
+    "Mild",
+    "Moderate",
+    "Severe",
+    "Proliferative"
+  ],
+  "side": 384,
+  "flip_average": true,
+  "locked_views": {
+    "reference": "flip_average",
+    "alternative": "flip_average"
+  },
+  "input": "prepare_image, RGB 0-255",
+  "model_sha256": "a43fc5f21d9ec4edc74ba6e5fb356662ac14fe6d70819deabe135181d32d41f4"
+}

@@ -1,0 +1,35 @@
+{
+  "recipe": "inception_dr_attention_v2",
+  "cohort_sha256": "d5bba614a9e572596bf270d305d40c12b978c188e38395debd2393a0e37df67a",
+  "seed": 42,
+  "side": 384,
+  "batch": 8,
+  "quick": false,
+  "weights_sha256": "9617109a16463f250180008f9818336b767bdf5164315e8cd5761a8c34caa62a",
+  "epochs": [
+    12,
+    3,
+    9
+  ],
+  "lr": [
+    0.0003,
+    1e-05
+  ],
+  "class_weights": [
+    0.8029657006263733,
+    1.6222944259643555,
+    1.296195387840271,
+    2.268503189086914,
+    2.3548190593719482
+  ],
+  "weight_power": 0.3,
+  "ordinal_strength": 0.4,
+  "flip_average": true,
+  "split": "5-fold StratifiedGroupKFold by patient, fold 0 test, fold 1 val",
+  "selection": "maximum validation accuracy per stage, first epoch on ties",
+  "tf": "2.21.0",
+  "keras": "3.13.2",
+  "sklearn": "1.6.1",
+  "python": "3.13.16",
+  "policy": "mixed_float16"
+}

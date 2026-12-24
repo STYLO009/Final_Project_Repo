@@ -1,0 +1,20 @@
+{
+  "alternative": "tuned",
+  "stages": {
+    "reference": {
+      "epoch": 9,
+      "val_accuracy": 0.4060364365577698,
+      "weights_sha256": "022bbcede5088def3a2e060d95a55993a68a316e7734a196c43050553890d576"
+    },
+    "warm": {
+      "epoch": 2,
+      "val_accuracy": 0.73234623670578,
+      "weights_sha256": "0dda1dcd34d719c5e05bd2d84f1b2bc1f804011d09a1c89c269ec9b5cb28402e"
+    },
+    "tuned": {
+      "epoch": 4,
+      "val_accuracy": 0.7555524110794067,
+      "weights_sha256": "b5aac2ab735c569cd29c99f84e21fa84462042766555135d1a656e22401fbb57"
+    }
+  }
+}
